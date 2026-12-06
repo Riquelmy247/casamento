@@ -77,8 +77,8 @@ export const giftRegistry = {
       category: 'Cozinha',
       image: 'https://http2.mlstatic.com/D_NQ_NP_2X_714545-MLA95383474203_102025-F.webp',
       link: 'https://meli.la/1odTUWn',
-      presentiado: 'Não',
-      presenteadoPor: '',
+      presentiado: 'Sim',
+      presenteadoPor: 'Marco e Camila',
     },
     {
       id: 11,
@@ -206,8 +206,8 @@ export const giftRegistry = {
       category: 'Outros',
       image: 'https://http2.mlstatic.com/D_NQ_NP_2X_768060-MLA99849794277_112025-F.webp',
       link: 'https://meli.la/2q3opBP',
-      presentiado: 'Não',
-      presenteadoPor: '',
+      presentiado: 'Sim',
+      presenteadoPor: 'Matheus e Juliana',
     },
     {
       id: 23,
